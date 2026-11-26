@@ -215,6 +215,12 @@ public:
   void alarmToggle();
   /**
    * @brief 
+   * enable the alarm and set it to trigger only once,
+   *
+   */
+  void alarmOneshot();
+  /**
+   * @brief 
    * Remove the alarm, all parameters and callback will be deleted
    */
   void remove();

@@ -1,5 +1,11 @@
 # Changelog
 
+## [5.3.0] - 2026-11-26
+
+### ADD:
+
+-alarmOneshot() to arm a one-shot alarm cue.
+
 ---
 ## [5.2.0] - 2026-07-28
 

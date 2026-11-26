@@ -215,12 +215,19 @@ WeeklyAlarm& WeeklyAlarm::dayToggle(timeDayOfWeek_t day)
 
 void WeeklyAlarm::alarmOn()
 {
-  if (!alarm) return;
-  if (isEnable()) return;
+  if (!alarm || !isEnable()) return;
   dayEnable( ALARM_ENABLE_MASK );
   if (alarm->reset() ) {
     sort(alarm);
   }
+}
+
+
+void WeeklyAlarm::alarmOneshot()
+{
+    if (!alarm || getDaysEnable() > 1 || alarm->target == 0) return;
+    dayEnable( ALARM_ENABLE_MASK );
+    sort(alarm);
 }
 
 
