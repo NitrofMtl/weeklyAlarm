@@ -1,7 +1,7 @@
 #include "WeeklyAlarm.h"
 
 
-#ifdef __NEWLIB__
+#ifndef USE_ARDUINO_TIMELIB
 void breakTime(time_t t, tmElements_t &tm)
 {
   struct tm *tm_info = gmtime(&t);

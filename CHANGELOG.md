@@ -1,5 +1,11 @@
 # Changelog
 
+## [5.4.0] - 2026-11-27
+
+### Fixed
+
+-POSIX macro detection
+
 ## [5.3.0] - 2026-11-26
 
 ### ADD:

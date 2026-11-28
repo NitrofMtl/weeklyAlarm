@@ -30,7 +30,11 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of
 
 #include "Arduino.h"
 
-#ifdef __NEWLIB__
+#if !(defined(ARDUINO_OPTA) || defined(ARDUINO_ARCH_STM32)) && defined(__NEWLIB__)
+#define USE_ARDUINO_TIMELIB
+#endif
+
+#ifndef USE_ARDUINO_TIMELIB
     #include <time.h>
     inline time_t now() {return time(nullptr);}
     typedef struct
